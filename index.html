@@ -228,8 +228,8 @@ h1,h2,h3{margin:0;color:var(--white)}
         <path d="M330 110H300M470 110H500M300 100v20M500 100v20" stroke-width="3"/>
       </svg></div>
     <div class="body">
-      <h3>Multi-row weeder, team Aggrovators</h3>
-      <p class="desc">An agricultural weeding machine built by a college team. I made the CAD diagrams and support the team with simulation and coding.</p>
+      <h3>Multi-row weeder, SAE TIFAN 2027</h3>
+      <p class="desc">A hybrid weeder for 4 crop rows, designed by team Aggrovators: spike rollers between rows and vision-guided spraying between plants. I made the CAD diagrams and support the team with simulation and coding.</p>
       <ul class="meta">
         <li><b>Team size:</b>College team</li>
         <li><b>My role:</b>CAD diagrams, plus simulation and coding support</li>
@@ -280,6 +280,7 @@ h1,h2,h3{margin:0;color:var(--white)}
   <div class="facts">
     <div><span>Degree</span><b>B.Tech Robotics and Automation Engineering</b></div>
     <div><span>University</span><b>MIT World Peace University, Pune</b></div>
+    <div><span>Graduating</span><b>2027</b></div>
     
   </div>
 </div></section>
@@ -531,6 +532,7 @@ body.dopen > section:not(#detail){display:none}
 .rv h2{font:500 12px var(--mono)!important;letter-spacing:.14em!important;text-transform:uppercase;color:var(--purple-hi)!important;margin:30px 0 12px!important;padding:0 0 8px!important;border-top:0!important;border-bottom:1px solid var(--line)}
 .rv .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px}
 .rv .row b{color:var(--white);font-weight:600}
+.rv li b{color:var(--ink);font-weight:600}
 .rv .row span{font:400 13px var(--mono);color:var(--muted)}
 .rv .sub{font-style:italic;font-size:14px!important;margin:2px 0 6px!important}
 .rv ul{margin:0;padding-left:18px;display:grid;gap:4px;color:var(--muted);font-size:15px}
@@ -549,12 +551,14 @@ body.dopen > section:not(#detail){display:none}
 <p><a href="https://www.linkedin.com/in/shardul-keskar-015481255">linkedin.com/in/shardul-keskar-015481255</a> &nbsp;|&nbsp; <a href="https://github.com/shardul-kesk">github.com/shardul-kesk</a></p></header>
 <h2>Summary</h2><p>Final-year Robotics and Automation Engineering student. I design robots in Fusion and simulate them in ROS 2 Jazzy and Gazebo. Seeking a robotics or mechanical design internship.</p>
 <h2>Technical skills</h2><dl><dt>Robotics software</dt><dd>ROS 2 Jazzy, ros2_control, Gazebo, RViz, URDF and Xacro</dd><dt>Languages</dt><dd>Python (intermediate), C++ (learning, ROS 2 nodes)</dd><dt>CAD and analysis</dt><dd>Autodesk Fusion, fabrication drawings, mechanism kinematics, Ansys (student)</dd><dt>Tools</dt><dd>Git and GitHub, Cursor, PyCharm, CLion, Ubuntu 24.04 on WSL 2</dd></dl>
-<h2>Experience</h2><div class="row"><b>Team member, Aggrovators (college team)</b><span>2026</span></div><p class="sub">Multi-row weeder</p><ul><li>Made the CAD diagrams for the machine.</li><li>Supported the team with simulation and coding.</li></ul>
-<h2>Education</h2><div class="row"><b>B.Tech, Robotics and Automation Engineering</b><span>Final year</span></div><p>MIT World Peace University, Pune, India</p><p>Self-paced course: Kinematics, Modelling, Electrical Systems and ROS 2 (in progress)</p>
-<h2>Projects</h2>
-<div class="row"><b>Pick-and-place robot arm, simulation</b><span>Nov 2026</span></div><p class="sub">Solo | ROS 2 Jazzy, Gazebo, ros2_control, C++, URDF/Xacro</p><ul><li>Simulated a 5-joint arm with gripper that picks and places a 3 cm cube in Gazebo.</li><li>Wrote the Xacro, ros2_control setup and 100 Hz trajectory controllers.</li><li>Wrote a C++ action client that runs the full pick-and-place sequence.</li><li>Built on the open-source SO-101 arm model (SO-ARM100, Apache-2.0).</li></ul>
-<div class="row"><b>Differential-drive AGV, simulation</b><span>Dec 2026</span></div><p class="sub">Solo | Fusion, ROS 2 Jazzy, Gazebo, ros2_control, RViz</p><ul><li>Designed a 0.60 x 0.40 m AGV in Fusion and exported it to URDF/Xacro.</li><li>Drove it in Gazebo with ros2_control differential drive and keyboard teleop.</li><li>Integrated a 360-degree LiDAR (10 Hz) and an IMU (100 Hz), shown in RViz.</li></ul>
-<div class="row"><b>Klann-linkage hexapod, team capstone</b><span>2026</span></div><p class="sub">Team of 4 | Fusion, Python</p><ul><li>Capstone to validate the Klann linkage as a walking system.</li><li>Designed the full CAD (chassis, six Klann legs, drive) and fabrication drawings.</li><li>Built a Python kinematic model from CAD pivots, matching foot paths to 0.08 mm and giving a +13.5 mm tripod stability margin.</li><li>Team-built prototype with five geared DC motors, tested walking on tile.</li></ul>
+<h2>Education</h2><div class="row"><b>B.Tech, Robotics and Automation Engineering</b><span>2027</span></div><p>MIT World Peace University, Pune, India</p><h2>Projects</h2>
+<div class="row"><b>Pick-and-place robot arm, simulation</b><span>Nov 2026</span></div><p class="sub">Solo | ROS 2 Jazzy, Gazebo, ros2_control, C++, URDF/Xacro</p><ul><li>Simulated a <b>5-joint arm with gripper</b> that picks and places a <b>3 cm cube</b> in <b>Gazebo</b>.</li><li>Wrote the <b>Xacro</b>, <b>ros2_control</b> setup and <b>100 Hz</b> trajectory controllers.</li><li>Wrote a <b>C++ action client</b> that runs the full pick-and-place sequence.</li><li>Built on the open-source SO-101 arm model (SO-ARM100, Apache-2.0).</li></ul>
+<div class="row"><b>Differential-drive AGV, simulation</b><span>Dec 2026</span></div><p class="sub">Solo | Fusion, ROS 2 Jazzy, Gazebo, ros2_control, RViz</p><ul><li>Designed a <b>0.60 × 0.40 m AGV</b> in <b>Fusion</b> and exported it to <b>URDF/Xacro</b>.</li><li>Drove it in <b>Gazebo</b> with <b>ros2_control differential drive</b> and keyboard teleop.</li><li>Integrated a <b>360-degree LiDAR</b> (10 Hz) and an <b>IMU</b> (100 Hz), shown in <b>RViz</b>.</li></ul>
+<div class="row"><b>Klann-linkage hexapod, team capstone</b><span>2026</span></div><p class="sub">Team of 4 | Fusion, Python</p><ul><li>Capstone to <b>validate the Klann linkage</b> as a walking system.</li><li>Designed the <b>full CAD</b> (chassis, six Klann legs, drive) and <b>fabrication drawings</b>.</li><li>Built a <b>Python kinematic model</b> from CAD pivots, matching foot paths to <b>0.08 mm</b> and giving a <b>+13.5 mm</b> tripod stability margin.</li><li>Team-built <b>prototype</b> with five geared DC motors, <b>tested walking</b> on tile.</li></ul>
+<div class="row"><b>Multi-row weeder, SAE TIFAN 2027</b><span>2026</span></div><p class="sub">Team Aggrovators | Hybrid category | CAD design, not yet fabricated</p><ul><li>Team design: <b>hybrid weeder</b> for <b>4 crop rows</b>: <b>3 Ø500 mm spike rollers</b> and <b>vision-guided spraying</b>.</li><li>Made the <b>CAD diagrams</b> for the implement: about <b>356 kg</b>, <b>600–750 mm</b> row pitch, <b>CAT II</b> frame.</li><li>Supported the team with <b>simulation and coding</b>.</li></ul>
+<h2>Extracurriculars</h2>
+<div class="row"><b>Team member, Aggrovators (college team)</b><span>2026</span></div><ul><li><b>Role:</b> team member. <b>Responsibilities:</b> CAD diagrams, plus simulation and coding support.</li></ul>
+<div class="row"><b>Self-paced robotics course, myEquation</b><span>In progress</span></div><ul><li>Covering <b>robot kinematics</b>, <b>modelling</b>, <b>electrical systems</b> and <b>ROS 2</b>.</li></ul>
 </article></template>
 <script>
 (function(){
